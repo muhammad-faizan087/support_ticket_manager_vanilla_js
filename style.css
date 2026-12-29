@@ -1,0 +1,196 @@
+* {
+  box-sizing: border-box;
+}
+
+.page {
+  width: 95vw;
+  margin: 0 auto;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  overflow: hidden;
+  height: 100vh;
+  font-size: 18px;
+}
+
+.page input,
+.page textarea,
+.page select,
+.page button {
+  font-size: inherit;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.header h1 {
+  margin: 0;
+  text-align: center;
+}
+
+.dashboard {
+  display: flex;
+  gap: 12px;
+}
+
+.stat-box {
+  flex: 1;
+  border: 1px solid #000;
+  padding: 12px;
+  text-align: center;
+  background: #000;
+  color: white;
+}
+
+.main-layout {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.panel {
+  border: 1px solid #000;
+  padding: 16px;
+}
+
+.overflow {
+  overflow-y: auto;
+  min-height: 0;
+  flex: 1;
+}
+
+.time-metrics {
+  display: flex;
+  gap: 12px;
+}
+
+.time-panel {
+  flex: 1;
+  border: 1px solid #000;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.metric-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.small-input {
+  width: 60px;
+}
+
+.metric-output {
+  margin: 0;
+}
+
+.form-panel {
+  width: 32%;
+  height: 100%;
+  min-height: 0;
+  gap: 20px;
+}
+
+.content-panel {
+  flex: 1;
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.panel h2,
+.panel h3 {
+  margin-top: 0;
+}
+
+.ticket-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-decoration: solid;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.filter-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.sorting-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.filter-panel h3 {
+  margin: 0;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.tickets-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+.tickets-table th,
+.tickets-table td {
+  border: 1px solid #000;
+  padding: 8px;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: break-word;
+}
+
+.col-id {
+  width: 10%;
+}
+.col-title {
+  width: 14%;
+}
+.col-desc {
+  width: 24%;
+}
+.col-category {
+  width: 11%;
+}
+.col-priority {
+  width: 8%;
+}
+.col-status {
+  width: 11%;
+}
+.col-date {
+  width: 10%;
+}
+.col-actions {
+  width: 12%;
+}

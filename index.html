@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Support Ticket Manager</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="page">
+    <header class="header">
+      <h1>TicketDesk - Support Ticket Management</h1>
+      <section id="tickets-dashboard" class="dashboard">
+        <div class="stat-box">Total: <span id="total-count">0</span></div>
+        <div class="stat-box">Open: <span id="open-count">0</span></div>
+        <div class="stat-box">
+          In-Progress: <span id="in-progress-count">0</span>
+        </div>
+        <div class="stat-box">Resolved: <span id="resolved-count">0</span></div>
+      </section>
+    </header>
+
+    <main class="main-layout">
+      <section class="panel form-panel header">
+        <div id="sort-tickets" class="panel sorting-panel">
+          <h3>Sort Ticket By Priority</h3>
+          <div class="filter-buttons">
+            <button id="sort_low_bt">Low</button>
+            <button id="sort_medium_bt">Medium</button>
+            <button id="sort_high_bt">High</button>
+          </div>
+        </div>
+        <div class="time-metrics">
+          <div class="time-panel">
+            <div class="metric-row">
+              <label for="resolve-mins-input">Time per ticket (mins):</label>
+              <input
+                type="number"
+                id="resolve-mins-input"
+                value="2"
+                min="1"
+                class="small-input"
+              />
+            </div>
+            <p class="metric-output">
+              Approx. time to resolve all:
+              <strong id="time-to-resolve">0 mins</strong>
+            </p>
+          </div>
+
+          <div class="time-panel">
+            <div class="metric-row">
+              <label for="recent-mins-input">Created in last (mins):</label>
+              <input
+                type="number"
+                id="recent-mins-input"
+                value="15"
+                min="1"
+                class="small-input"
+              />
+            </div>
+            <p class="metric-output">
+              Recent tickets: <strong id="recent-tickets">0 tickets</strong>
+            </p>
+          </div>
+        </div>
+        <div id="create-ticket">
+          <h2 id="form-heading">Create a ticket</h2>
+          <form id="ticket-form" class="ticket-form">
+            <label class="form-field">
+              Title
+              <input
+                type="text"
+                id="ticket-title"
+                placeholder="What is it about?"
+              />
+            </label>
+            <label class="form-field">
+              Description
+              <textarea
+                id="ticket-description"
+                rows="5"
+                placeholder="Explain your issue in detail..."
+              ></textarea>
+            </label>
+            <label class="form-field">
+              Category
+              <select id="ticket-category">
+                <option value="">--Please choose an option--</option>
+                <option value="Technical_Issue">Technical Issue</option>
+                <option value="Billing">Billing</option>
+                <option value="Account">Account</option>
+                <option value="General_Inquiry">General Inquiry</option>
+              </select>
+            </label>
+            <label class="form-field">
+              Priority
+              <select id="ticket-priority">
+                <option value="">--Please choose an option--</option>
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+              </select>
+            </label>
+            <div class="form-actions">
+              <button type="submit" id="submit-btn">Create</button>
+              <button type="button" id="cancel-edit-btn" style="display: none">
+                Cancel
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <div class="content-panel">
+        <section id="filter-tickets" class="panel filter-panel">
+          <h3>Filter Ticket By Priority</h3>
+          <div class="filter-buttons">
+            <button id="low_bt">Low</button>
+            <button id="medium_bt">Medium</button>
+            <button id="high_bt">High</button>
+            <button id="all_bt">All</button>
+          </div>
+        </section>
+
+        <section id="tickets-list" class="panel overflow">
+          <h2 id="tickets-list-heading">All Tickets</h2>
+          <table class="tickets-table">
+            <thead>
+              <tr>
+                <th class="col-id">ID</th>
+                <th class="col-title">Title</th>
+                <th class="col-desc">Description</th>
+                <th class="col-category">Category</th>
+                <th class="col-priority">Priority</th>
+                <th class="col-status">Status</th>
+                <th class="col-date">Date</th>
+                <th class="col-actions">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="tickets-list-body"></tbody>
+          </table>
+        </section>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
