@@ -115,21 +115,6 @@ Each ticket object follows this shape:
 
 ---
 
-## Getting Started
-
-No build tools, package managers, or backend servers are required.
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/<your-username>/<your-repo-name>.git
-   cd <your-repo-name>
-   ```
-2. **Run the app:**
-   - Open `index.html` directly in your browser, **or**
-   - Use the **Live Server** extension in VS Code for automatic reloads while developing.
-
----
-
 ## Future Improvements
 
 - Add a **search bar** to filter tickets by `title` and `description`.
