@@ -4,6 +4,12 @@ A lightweight, single-page support ticket management application built with **Va
 
 ---
 
+## Screenshots
+
+### Dashboard
+
+![TicketDesk Dashboard](./vanilla.png)
+
 ## Table of Contents
 
 - [Features](#features)
